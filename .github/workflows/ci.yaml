@@ -98,7 +98,7 @@ jobs:
         env:
           INSTANCE_ID: ${{ secrets.EC2_INSTANCE_ID }}
           AWS_REGION: eu-north-1
-          AWS_ACCOUNT_ID: "674199615213"
+          AWS_ACCOUNT_ID: "673735763894"
           IMAGE_TAG: ${{ github.sha }}
         run: |
           IMAGE_URI="${AWS_ACCOUNT_ID}.dkr.ecr.${AWS_REGION}.amazonaws.com/node-ci-cd:${IMAGE_TAG}"
