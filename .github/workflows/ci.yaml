@@ -112,7 +112,7 @@ jobs:
                 "set -e",
                 "aws ecr get-login-password --region \($region) | docker login --username AWS --password-stdin \($registry)",
                 "docker pull \($image)",
-                "docker rm -f node-ci-cd || true",
+                "docker rm -f node-app || true",
                 "docker run -d --restart unless-stopped --name node-app -p 3000:3000 \($image)",
                 "docker ps"
               ]
